@@ -1,1 +1,4 @@
 /venv
+.classpath
+.project
+.settings
