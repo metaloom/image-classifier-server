@@ -1,0 +1,9 @@
+torch
+transformers
+Pillow
+requests
+sentencepiece
+protobuf
+fastapi
+uvicorn[standard]
+python-multipart
